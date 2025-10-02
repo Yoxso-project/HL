@@ -1,0 +1,490 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan + Cotización — Transformación Total (Zoho CRM Free) | TONY GAS, C.A.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #f0f4f8; }
+    .gradient-text { background: linear-gradient(45deg,#003F5C,#366E8A); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+    .kpi-card { background:white; border-radius:0.75rem; box-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1),0 2px 4px -2px rgb(0 0 0 / 0.1); padding:1.25rem; text-align:center; transition:transform .3s ease, box-shadow .3s ease;}
+    .kpi-card:hover { transform:translateY(-4px); box-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1),0 4px 6px -4px rgb(0 0 0 / 0.1); }
+    .timeline-item { position:relative; padding-bottom:2rem; padding-left:2.25rem; border-left:2px solid #7CB5D2; }
+    .timeline-item:last-child { border-left-color: transparent; }
+    .timeline-dot { position:absolute; left:-10px; top:0; height:20px; width:20px; background-color:#366E8A; border-radius:9999px; border:3px solid #f0f4f8; }
+    .btn-toggle { border-width:1px; border-color:#cbd5e1; }
+    .btn-toggle.active { background:#003F5C; color:#fff; border-color:#003F5C; }
+    .chart-container { position:relative; width:100%; height:360px; }
+    @media (min-width:768px){ .chart-container{ height:420px; } }
+  </style>
+</head>
+<body class="text-[#003F5C]">
+  <header class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center gap-4 mb-4">
+        <img src="https://highlevel-solutions.com/wp-content/uploads/2023/07/mylogo.png" alt="High-Level Solutions Logo" class="h-12">
+        <div>
+          <h2 class="text-xl font-bold text-[#003F5C]">High-Level Solutions</h2>
+          <p class="text-sm text-[#366E8A]">Innovative Marketing Solutions for Your Business</p>
+        </div>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight gradient-text">Transformación Comercial con Zoho CRM Free</h1>
+      <p class="mt-2 text-lg text-[#366E8A]">Plan y Cotización profesional para TONY GAS, C.A. (Zulia)</p>
+      <div class="mt-4 flex flex-wrap gap-2">
+        <span class="px-3 py-1 rounded-full bg-[#C1E7FF] text-[#003F5C] font-semibold">Zoho CRM Free (3 usuarios)</span>
+        <span class="px-3 py-1 rounded-full bg-[#C1E7FF] text-[#003F5C] font-semibold">Google Business Profile</span>
+        <span class="px-3 py-1 rounded-full bg-[#C1E7FF] text-[#003F5C] font-semibold">WhatsApp Business</span>
+        <span class="px-3 py-1 rounded-full bg-[#C1E7FF] text-[#003F5C] font-semibold">Retargeting + Ads A/B</span>
+      </div>
+    </div>
+  </header>
+  <main class="max-w-7xl mx-auto py-10 px-4 sm:px-6 lg:px-8">
+    <section id="resumen" class="mb-14">
+      <div class="bg-white rounded-xl shadow-lg p-6 sm:p-8">
+        <h2 class="text-3xl font-bold">Resumen Ejecutivo</h2>
+        <p class="mt-3 text-gray-700">Priorizar comunicación y seguimiento con herramientas gratuitas o de bajo costo: Zoho CRM Free + WhatsApp Business + Google Business Profile. Iniciar con un piloto de 2 semanas con 1 VA part-time; escalar según KPIs. Ads pequeños y medibles optimizados a clic→WhatsApp y retargeting a clientes previos.</p>
+        <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="kpi-card">
+            <div class="text-5xl mb-2">🧭</div>
+            <p class="font-semibold">Enfoque</p>
+            <p class="text-gray-600">Comunicación, trazabilidad y retención por encima de Ads masivos.</p>
+          </div>
+          <div class="kpi-card">
+            <div class="text-5xl mb-2">💸</div>
+            <p class="font-semibold">Presupuesto Lean</p>
+            <p class="text-gray-600">505–610 USD/mes + costos únicos del Mes 1.</p>
+          </div>
+          <div class="kpi-card">
+            <div class="text-5xl mb-2">📈</div>
+            <p class="font-semibold">Escalamiento</p>
+            <p class="text-gray-600">Telemarketing FT y Community PT en 3–12 meses; 2 FT si ventas +30% (1–3 años).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="prioridades" class="mb-14">
+      <div class="text-center mb-8">
+        <h2 class="text-3xl sm:text-4xl font-extrabold">Prioridades Inmediatas (Acción YA)</h2>
+        <p class="mt-2 text-[#366E8A]">Acciones concretas para detener la fuga de clientes y recuperar pedidos.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 bg-white rounded-lg shadow-md border-l-4 border-[#366E8A]">
+          <h3 class="text-xl font-bold">Google Business Profile</h3>
+          <p class="text-gray-700 mt-2">Reclamar/crear la ficha. Subir fotos de flota/uniformes/tienda. Horario y CTA a WhatsApp. Gratis.</p>
+        </div>
+        <div class="p-6 bg-white rounded-lg shadow-md border-l-4 border-[#366E8A]">
+          <h3 class="text-xl font-bold">Zoho CRM Free</h3>
+          <p class="text-gray-700 mt-2">Configurar 3 usuarios (dueño, VA atención, telemarketing) e importar Excel de clientes.</p>
+        </div>
+        <div class="p-6 bg-white rounded-lg shadow-md border-l-4 border-[#366E8A]">
+          <h3 class="text-xl font-bold">WhatsApp Business</h3>
+          <p class="text-gray-700 mt-2">Catálogo, mensajes automáticos, botones en GMB y landing; click-to-chat.</p>
+        </div>
+        <div class="p-6 bg-white rounded-lg shadow-md border-l-4 border-[#366E8A]">
+          <h3 class="text-xl font-bold">Retención y Ads Prueba</h3>
+          <p class="text-gray-700 mt-2">Broadcast personalizado a 200 clientes perdidos y pruebas A/B de 50–100 USD/semana (clic→WhatsApp).</p>
+        </div>
+      </div>
+    </section>
+    <section id="zoho" class="mb-14">
+      <div class="text-center mb-8">
+        <h2 class="text-3xl sm:text-4xl font-extrabold">Implementación Rápida — Zoho CRM Free</h2>
+        <p class="mt-2 text-[#366E8A]">Cubre lead management, pipeline, tareas y móvil. Sin costo inicial.</p>
+      </div>
+      <div class="bg-white rounded-lg shadow-lg p-6 sm:p-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div>
+            <ul class="space-y-3 text-gray-700 list-disc list-inside">
+              <li>Importar la lista actual (Excel) y limpiar duplicados.</li>
+              <li>Pipeline: Prospección → Cotización → Pedido → Entregado → Perdido.</li>
+              <li>Campos: dirección, último pedido, estado (activo/inactivo), motivo de pérdida.</li>
+              <li>Flujos: tarea automática 24h post-contacto y recordatorios de entrega.</li>
+              <li>App móvil para dueño y VAs; seguimiento en campo.</li>
+            </ul>
+          </div>
+          <div class="space-y-3">
+            <div class="kpi-card text-left">
+              <p class="font-semibold">Resultado esperado</p>
+              <p class="text-gray-600">Menor churn por seguimiento automatizado y mejor control del pipeline.</p>
+            </div>
+            <div class="kpi-card text-left">
+              <p class="font-semibold">Versus Excel</p>
+              <p class="text-gray-600">Trazabilidad, tareas y vistas móviles superan hojas sueltas sin historial.</p>
+            </div>
+            <div class="kpi-card text-left">
+              <p class="font-semibold">Término de prueba</p>
+              <p class="text-gray-600">Prueba operativa de 2 semanas antes de comprometer contrato mensual.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="equipo" class="mb-14">
+      <div class="text-center mb-8">
+        <h2 class="text-3xl sm:text-4xl font-extrabold">Equipo y Escalamiento</h2>
+        <p class="mt-2 text-[#366E8A]">Mantener mano de obra en USD con precios competitivos para Venezuela.</p>
+      </div>
+      <div class="bg-white rounded-lg shadow-lg p-6 sm:p-8">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <h3 class="text-2xl font-bold">Corto plazo (0–2 semanas)</h3>
+          <p class="text-gray-700 mt-1">1 VA part-time para atención y telemarketing. Decisión de escalar tras KPIs.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <h3 class="text-2xl font-bold">Semanas 3–8</h3>
+          <p class="text-gray-700 mt-1">Escalar a 2 VAs part-time: Telemarketing + Website Dev (350 USD) y Social Media (350 USD).</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <h3 class="text-2xl font-bold">Mediano plazo (3–12 meses)</h3>
+          <p class="text-gray-700 mt-1">1 Telemarketer Full-Time (500 USD/mes) + 1 Community/Social Media Part-Time (350 USD/mes).</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <h3 class="text-2xl font-bold">Largo plazo (1–3 años)</h3>
+          <p class="text-gray-700 mt-1">Escalar a 2 Full-Time cuando ventas suban +30%.</p>
+        </div>
+      </div>
+    </section>
+    <section id="canales" class="mb-14">
+      <div class="text-center mb-8">
+        <h2 class="text-3xl sm:text-4xl font-extrabold">Canales y Campañas</h2>
+        <p class="mt-2 text-[#366E8A]">No basar la recuperación solo en Ads. En Zulia funciona GMB + WhatsApp + orgánico.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 bg-white rounded-lg shadow-md">
+          <h3 class="text-xl font-bold">Google Business Profile</h3>
+          <p class="text-gray-700 mt-2">Gratis. Mejora búsquedas locales. Publicaciones semanales con promos y novedades.</p>
+        </div>
+        <div class="p-6 bg-white rounded-lg shadow-md">
+          <h3 class="text-xl font-bold">WhatsApp Business</h3>
+          <p class="text-gray-700 mt-2">Optimizar para clic→chat. Enlaces UTM desde GMB y landing. Plantillas de respuesta.</p>
+        </div>
+        <div class="p-6 bg-white rounded-lg shadow-md">
+          <h3 class="text-xl font-bold">Ads de Prueba</h3>
+          <p class="text-gray-700 mt-2">$50–$100/semana. CPC realista 0.7–1.5 USD. Optimizar a clic→WhatsApp.</p>
+        </div>
+        <div class="p-6 bg-white rounded-lg shadow-md">
+          <h3 class="text-xl font-bold">Retargeting</h3>
+          <p class="text-gray-700 mt-2">Importar Excel a Zoho y Facebook Audiencias Personalizadas para reducir CAC.</p>
+        </div>
+      </div>
+    </section>
+    <section id="web" class="mb-14">
+      <div class="bg-white rounded-lg shadow-lg p-6 sm:p-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold">Web y Presencia Online</h2>
+            <ul class="mt-4 space-y-2 text-gray-700 list-disc list-inside">
+              <li>Prioridad 1: Perfil de Google Business con fotos de flota/uniformes y CTA a WhatsApp (gratis).</li>
+              <li>Prioridad 2: Landing WordPress one‑pager + formulario WhatsApp. Costo único 100–250 USD. Hosting ~5 USD/mes.</li>
+            </ul>
+          </div>
+          <div class="kpi-card">
+            <div class="text-5xl mb-2">🖥️</div>
+            <p class="font-semibold">Catálogo simple y claro</p>
+            <p class="text-gray-600">Mostrar precios, zonas de cobertura, horarios y botón directo a WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="logistica" class="mb-14">
+      <div class="bg-white rounded-lg shadow-lg p-6 sm:p-8">
+        <h2 class="text-3xl sm:text-4xl font-extrabold">Logística y Eficiencia de Rutas</h2>
+        <p class="mt-3 text-gray-700">Auditar 1 semana y calcular km recorridos por orden. Ahorros en combustible y tiempo mejoran el SLA y son argumento de venta fuerte en Zulia.</p>
+      </div>
+    </section>
+    <section id="kpis" class="mb-14">
+      <div class="text-center mb-8">
+        <h2 class="text-3xl sm:text-4xl font-extrabold">KPIs — Primeros 90 Días</h2>
+        <p class="mt-2 text-[#366E8A]">Indicadores operativos para validar el escalamiento.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="kpi-card">
+          <p class="text-sm text-gray-500">Tiempo de respuesta WhatsApp</p>
+          <p class="text-4xl font-extrabold mt-1">&lt; 1 h</p>
+          <p class="text-gray-600 mt-1">Meta inicial &lt;4h; objetivo día 30: &lt;1h.</p>
+        </div>
+        <div class="kpi-card">
+          <p class="text-sm text-gray-500">Pedidos diarios</p>
+          <p class="text-4xl font-extrabold mt-1">+5–15%</p>
+          <p class="text-gray-600 mt-1">Mantener 70 y recuperar 5–15% en 1–3 meses.</p>
+        </div>
+        <div class="kpi-card">
+          <p class="text-sm text-gray-500">Churn mensual</p>
+          <p class="text-4xl font-extrabold mt-1">-20%</p>
+          <p class="text-gray-600 mt-1">Tras 60 días de CRM + VA.</p>
+        </div>
+      </div>
+    </section>
+    <section id="cotizacion" class="mb-14">
+      <div class="text-center mb-8">
+        <h2 class="text-3xl sm:text-4xl font-extrabold">Cotización Ajustada — Paquete "Transformación Total"</h2>
+        <p class="mt-2 text-[#366E8A]">Escenarios de inversión mensual y costos únicos. Dinámico y transparente.</p>
+      </div>
+      <div class="bg-white rounded-lg shadow-lg p-6 sm:p-8">
+        <div class="flex flex-wrap gap-3 justify-center">
+          <button class="btn-toggle active px-4 py-2 rounded-lg" data-scenario="lean">Escenario LEAN</button>
+          <button class="btn-toggle px-4 py-2 rounded-lg" data-scenario="recom">Recomendado (2 VAs)</button>
+          <button class="btn-toggle px-4 py-2 rounded-lg" data-scenario="mediano">Mediano (3–12m)</button>
+        </div>
+        <div class="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div class="space-y-4">
+            <div class="p-5 rounded-lg border border-slate-200">
+              <h3 class="text-2xl font-bold" id="scenario-name">Escenario LEAN (arranque con 1 VA PT)</h3>
+              <ul class="mt-3 space-y-2 text-gray-700" id="breakdown-list">
+                <li>Personal: <span id="personal-label">1 VA PT (atención/telemarketing)</span> — <span class="font-semibold" id="line-personal">$350</span></li>
+                <li>Ads prueba (FB/IG → WhatsApp) — <span class="font-semibold" id="line-ads">$150</span> / mes</li>
+                <li>Hosting + dominio — <span class="font-semibold" id="line-hosting">$7.50</span> / mes</li>
+                <li>Contingencia / comunicaciones — <span class="font-semibold" id="line-cont">$50</span> / mes</li>
+              </ul>
+              <div class="mt-4 p-4 bg-slate-50 rounded-lg">
+                <p class="text-sm text-gray-500">Costos únicos del Mes 1</p>
+                <ul class="text-gray-700 list-disc list-inside" id="unique-list">
+                  <li>Consultoría / setup CRM (retainer light) — <span class="font-semibold">$150</span></li>
+                  <li>Landing WordPress (opcional) — <span class="font-semibold">$100–$250</span> único</li>
+                </ul>
+              </div>
+              <div class="mt-4 flex items-baseline gap-3">
+                <p class="text-4xl font-extrabold" id="monthly-total">$558</p>
+                <p class="text-gray-500">/ mes</p>
+              </div>
+              <p class="text-sm text-gray-500" id="monthly-range">Rango estimado: 505–610 USD/mes</p>
+            </div>
+            <div class="p-5 rounded-lg border border-slate-200">
+              <h4 class="text-xl font-semibold">Notas</h4>
+              <ul class="mt-2 text-gray-700 space-y-1">
+                <li>Ads en sprints de 2 semanas; medir CPC/CPA. Pausar si CPA > LTV.</li>
+                <li>Zoho CRM Free (hasta 3 usuarios) sin costo. Soporte a demanda.</li>
+                <li>Cancelar o ajustar mes a mes según métricas.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="space-y-8">
+            <div>
+              <h4 class="text-xl font-semibold mb-2">Distribución de presupuesto mensual</h4>
+              <div class="chart-container">
+                <canvas id="budgetChart"></canvas>
+              </div>
+            </div>
+            <div>
+              <h4 class="text-xl font-semibold mb-2">Clics esperados con 100 USD según CPC</h4>
+              <div class="chart-container">
+                <canvas id="cpcChart"></canvas>
+              </div>
+              <p class="text-sm text-gray-500 mt-2">Con CPC 0.7–1.5 USD, se esperan ~66–142 clics por 100 USD. Optimizar a clic→WhatsApp.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="riesgos" class="mb-14">
+      <div class="bg-white rounded-lg shadow-lg p-6 sm:p-8">
+        <h2 class="text-3xl sm:text-4xl font-extrabold">Riesgos y Mitigaciones (Venezuela/Zulia)</h2>
+        <ul class="mt-3 space-y-2 text-gray-700 list-disc list-inside">
+          <li>Volatilidad de combustible/transporte → Reserva operativa del 10% del OpEx.</li>
+          <li>Cortes de luz/conectividad → VAs con datos móviles y rutinas offline; SMS como fallback.</li>
+          <li>Pagos en USD vs VES → Pagar a VAs y proveedores en USD; margen por fluctuaciones.</li>
+        </ul>
+      </div>
+    </section>
+    <section id="conclusion" class="mb-14">
+      <div class="text-center">
+        <h2 class="text-3xl sm:text-4xl font-extrabold">Conclusión y Recomendación</h2>
+        <p class="mt-3 text-gray-700 max-w-3xl mx-auto">Prioridad: comunicación (Zoho + WhatsApp + 1 VA PT) para detener la fuga de clientes con baja inversión. Segundo: pruebas publicitarias pequeñas y retargeting; medir y escalar según CPA. Presupuesto inicial lean: 505–610 USD/mes + costos únicos del Mes 1. Escalar a 2 VAs/PT o FT con evidencia de KPIs.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-white">
+    <div class="max-w-7xl mx-auto py-10 px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-2xl font-bold gradient-text">¿Listos para empezar?</p>
+      <p class="mt-2 text-gray-600">Integración hoy, resultados esta semana. Zulia necesita respuestas rápidas.</p>
+    </div>
+  </footer>
+  <script>
+    function processLabels(labels, maxLength) {
+      return labels.map(label => {
+        if (label.length <= maxLength) return label;
+        const words = label.split(' ');
+        const newLabel = [];
+        let current = '';
+        for (const w of words) {
+          if ((current + ' ' + w).trim().length > maxLength) {
+            newLabel.push(current.trim());
+            current = w;
+          } else {
+            current = (current + ' ' + w).trim();
+          }
+        }
+        if (current) newLabel.push(current.trim());
+        return newLabel;
+      });
+    }
+    const sharedTooltipCallback = {
+      plugins: {
+        tooltip: {
+          callbacks: {
+            title: function(tooltipItems){
+              const item = tooltipItems[0];
+              const label = item.chart.data.labels[item.dataIndex];
+              return Array.isArray(label) ? label.join(' ') : label;
+            }
+          }
+        },
+        legend: { labels: { font: { size: 14, family: 'Inter' } } }
+      }
+    };
+    const scenarios = {
+      lean: {
+        name: 'Escenario LEAN (arranque con 1 VA PT)',
+        personalLabel: '1 VA PT (atención/telemarketing)',
+        personal: 350,
+        ads: 105, // mid dentro de 70–140 (reducido 30%)
+        hosting: 7.5, // mid dentro de 5–10
+        cont: 50,
+        range: '457–552 USD/mes',
+        uniques: ['Consultoría / setup CRM — $150 (único)','Landing WordPress (opcional) — $100–$250 (único)']
+      },
+      recom: {
+        name: 'Recomendado (2 VAs PT: Telemarketing+Web Dev y Social Media)',
+        personalLabel: '2 VAs PT (350 + 350)',
+        personal: 700,
+        ads: 210, // mid dentro de 140–280 (reducido 30%)
+        hosting: 7.5,
+        cont: 50,
+        range: '907–1112 USD/mes',
+        uniques: ['Consultoría / setup CRM — $150 (único)','Landing WordPress (opcional) — $100–$250 (único)']
+      },
+      mediano: {
+        name: 'Mediano plazo (3–12m): 1 Telemarketer FT + 1 Community PT',
+        personalLabel: 'Telemarketer FT (500) + Community PT (350)',
+        personal: 850,
+        ads: 315, // mid dentro de 210–420 (reducido 30%)
+        hosting: 7.5,
+        cont: 50,
+        range: '1157–1362 USD/mes',
+        uniques: ['Consultoría / setup CRM — $150 (único)','Landing WordPress (opcional) — $100–$250 (único)']
+      }
+    };
+
+    function formatUSD(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+    function formatUSDKeepCents(n) { return '$' + n.toFixed(2); }
+    function computeMonthlyTotal(s) { return s.personal + s.ads + s.hosting + s.cont; }
+
+    const scenarioNameEl = document.getElementById('scenario-name');
+    const personalLabelEl = document.getElementById('personal-label');
+    const linePersonalEl = document.getElementById('line-personal');
+    const lineAdsEl = document.getElementById('line-ads');
+    const lineHostingEl = document.getElementById('line-hosting');
+    const lineContEl = document.getElementById('line-cont');
+    const monthlyTotalEl = document.getElementById('monthly-total');
+    const monthlyRangeEl = document.getElementById('monthly-range');
+    const uniqueListEl = document.getElementById('unique-list');
+
+    let budgetChart = null;
+
+    function buildBudgetChart(s) {
+      const ctx = document.getElementById('budgetChart');
+      if (!ctx) return;
+      budgetChart = new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+          labels: ['Personal','Ads','Hosting','Contingencia'],
+          datasets: [{
+            data: [s.personal, s.ads, s.hosting, s.cont],
+            backgroundColor: ['#003F5C','#7CB5D2','#5096B2','#9ECFE4'],
+            borderColor: ['#003F5C','#7CB5D2','#5096B2','#9ECFE4'],
+            borderWidth: 1
+          }]
+        },
+        options: {
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { font: { family: 'Inter', size: 12 } }
+            }
+          }
+        }
+      });
+    }
+
+    function updateBudgetChart(s) {
+      if (!budgetChart) return buildBudgetChart(s);
+      budgetChart.data.datasets[0].data = [s.personal, s.ads, s.hosting, s.cont];
+      budgetChart.update();
+    }
+
+    function buildCpcChart() {
+      const ctx = document.getElementById('cpcChart');
+      if (!ctx) return;
+      const cpcs = [0.7, 1.0, 1.5];
+      const clicks = cpcs.map(v => Math.round(100 / v));
+      new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: cpcs.map(c => 'CPC $' + c.toFixed(2)),
+          datasets: [{
+            label: 'Clics por $100',
+            data: clicks,
+            backgroundColor: '#366E8A',
+            borderColor: '#366E8A',
+            borderWidth: 1
+          }]
+        },
+        options: {
+          maintainAspectRatio: false,
+          scales: { y: { beginAtZero: true, suggestedMax: 160 } },
+          ...sharedTooltipCallback
+        }
+      });
+    }
+
+    function renderScenario(key) {
+      const s = scenarios[key];
+      if (!s) return;
+      if (scenarioNameEl) scenarioNameEl.textContent = s.name;
+      if (personalLabelEl) personalLabelEl.textContent = s.personalLabel;
+      if (linePersonalEl) linePersonalEl.textContent = formatUSD(s.personal);
+      if (lineAdsEl) lineAdsEl.textContent = formatUSD(s.ads);
+      if (lineHostingEl) lineHostingEl.textContent = formatUSDKeepCents(s.hosting);
+      if (lineContEl) lineContEl.textContent = formatUSD(s.cont);
+      if (monthlyTotalEl) monthlyTotalEl.textContent = formatUSD(computeMonthlyTotal(s));
+      if (monthlyRangeEl) monthlyRangeEl.textContent = 'Rango estimado: ' + s.range;
+
+      if (uniqueListEl) {
+        uniqueListEl.innerHTML = '';
+        s.uniques.forEach(txt => {
+          const li = document.createElement('li');
+          li.textContent = txt;
+          uniqueListEl.appendChild(li);
+        });
+      }
+
+      updateBudgetChart(s);
+
+      document.querySelectorAll('.btn-toggle').forEach(btn => {
+        if (btn.dataset.scenario === key) btn.classList.add('active');
+        else btn.classList.remove('active');
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelectorAll('.btn-toggle').forEach(btn => {
+        btn.addEventListener('click', () => {
+          renderScenario(btn.dataset.scenario);
+        });
+      });
+      buildCpcChart();
+      renderScenario('lean');
+    });
+  </script>
+</body>
+</html>
