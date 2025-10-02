@@ -392,7 +392,7 @@
 
     function buildBudgetChart(s) {
       const ctx = document.getElementById('budgetChart');
-      if (!ctx) return;
+      if (!ctx || typeof Chart === 'undefined') return;
       budgetChart = new Chart(ctx, {
         type: 'doughnut',
         data: {
@@ -424,7 +424,7 @@
 
     function buildCpcChart() {
       const ctx = document.getElementById('cpcChart');
-      if (!ctx) return;
+      if (!ctx || typeof Chart === 'undefined') return;
       const cpcs = [0.7, 1.0, 1.5];
       const clicks = cpcs.map(v => Math.round(100 / v));
       new Chart(ctx, {
@@ -482,7 +482,9 @@
           renderScenario(btn.dataset.scenario);
         });
       });
-      buildCpcChart();
+      if (typeof Chart !== 'undefined') {
+        buildCpcChart();
+      }
       renderScenario('lean');
     });
   </script>
